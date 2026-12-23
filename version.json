@@ -3,11 +3,11 @@
   "date": "2026-12-22",
   "notes": "A new design built around the map, with search, your places, trips and your account in one panel. Stop can take your iPhone home. Trips can leave later, wait at each stop, and take as long as you choose. UseAlibi now notices a lost connection by itself, and trips keep the speed you chose.",
   "url": "https://github.com/gmazaratti/UseAlibi-releases/releases/download/v0.2.0/UseAlibi-Setup.exe",
-  "url_macos": "https://github.com/gmazaratti/UseAlibi-releases/releases/download/v0.1.96/UseAlibi-macOS.dmg",
+  "url_macos": "https://github.com/gmazaratti/UseAlibi-releases/releases/download/v0.2.0/UseAlibi-macOS.dmg",
   "version_windows": "0.2.0",
   "date_windows": "2026-12-22",
   "notes_windows": "A new design built around the map, with search, your places, trips and your account in one panel. Stop can take your iPhone home. Trips can leave later, wait at each stop, and take as long as you choose. UseAlibi now notices a lost connection by itself, and trips keep the speed you chose.",
-  "version_macos": "0.1.96",
+  "version_macos": "0.2.0",
   "date_macos": "2026-12-22",
-  "notes_macos": "After Stop, an iPhone could go on showing the last place you set for several minutes. UseAlibi now has it look for its real location straight away: it may show as a wide circle first, then sharpen. Stop also ends a running trip now, where the trip could move your iPhone again a moment later. Wi-Fi could fail straight away with your iPhone on the same network; UseAlibi now also tries the address it saved when you set Wi-Fi up."
+  "notes_macos": "A new design built around the map, with search, your places, trips and your account in one panel. Stop can take your iPhone home. Trips can leave later, wait at each stop, and take as long as you choose. UseAlibi now notices a lost connection by itself, and trips keep the speed you chose."
 }
