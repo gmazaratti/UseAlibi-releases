@@ -9,5 +9,7 @@
   "notes_windows": "A new design built around the map, with search, your places, trips and your account in one panel. Stop can take your iPhone home. Trips can leave later, wait at each stop, and take as long as you choose. UseAlibi now notices a lost connection by itself, and trips keep the speed you chose.",
   "version_macos": "0.2.0",
   "date_macos": "2026-12-22",
-  "notes_macos": "A new design built around the map, with search, your places, trips and your account in one panel. Stop can take your iPhone home. Trips can leave later, wait at each stop, and take as long as you choose. UseAlibi now notices a lost connection by itself, and trips keep the speed you chose."
+  "notes_macos": "A new design built around the map, with search, your places, trips and your account in one panel. Stop can take your iPhone home. Trips can leave later, wait at each stop, and take as long as you choose. UseAlibi now notices a lost connection by itself, and trips keep the speed you chose.",
+  "min_version_windows": "0.2.0",
+  "min_version_macos": "0.2.0"
 }
