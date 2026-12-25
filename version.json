@@ -26,5 +26,34 @@
       "url": "https://github.com/gmazaratti/UseAlibi-releases/releases/download/v0.2.0/UseAlibi-Setup.exe",
       "url_macos": "https://github.com/gmazaratti/UseAlibi-releases/releases/download/v0.2.0/UseAlibi-macOS.dmg"
     }
-  ]
+  ],
+  "ios_support": {
+    "notice": "",
+    "rows": [
+      {
+        "ios": "27",
+        "computer": "works",
+        "iphone": "untested",
+        "note": ""
+      },
+      {
+        "ios": "26",
+        "computer": "works",
+        "iphone": "works",
+        "note": ""
+      },
+      {
+        "ios": "18",
+        "computer": "works",
+        "iphone": "needs",
+        "note": ""
+      },
+      {
+        "ios": "17",
+        "computer": "works",
+        "iphone": "needs",
+        "note": "On a Mac, 17.4 or newer."
+      }
+    ]
+  }
 }
