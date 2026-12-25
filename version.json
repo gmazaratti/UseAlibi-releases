@@ -1,15 +1,24 @@
 {
-  "version": "0.2.0",
-  "date": "2026-12-22",
-  "notes": "A new design built around the map, with search, your places, trips and your account in one panel. Stop can take your iPhone home. Trips can leave later, wait at each stop, and take as long as you choose. UseAlibi now notices a lost connection by itself, and trips keep the speed you chose.",
-  "url": "https://github.com/gmazaratti/UseAlibi-releases/releases/download/v0.2.0/UseAlibi-Setup.exe",
-  "url_macos": "https://github.com/gmazaratti/UseAlibi-releases/releases/download/v0.2.0/UseAlibi-macOS.dmg",
-  "version_windows": "0.2.0",
-  "date_windows": "2026-12-22",
-  "notes_windows": "A new design built around the map, with search, your places, trips and your account in one panel. Stop can take your iPhone home. Trips can leave later, wait at each stop, and take as long as you choose. UseAlibi now notices a lost connection by itself, and trips keep the speed you chose.",
-  "version_macos": "0.2.0",
-  "date_macos": "2026-12-22",
-  "notes_macos": "A new design built around the map, with search, your places, trips and your account in one panel. Stop can take your iPhone home. Trips can leave later, wait at each stop, and take as long as you choose. UseAlibi now notices a lost connection by itself, and trips keep the speed you chose.",
+  "version": "0.2.3",
+  "date": "2026-12-25",
+  "notes": "UseAlibi on your iPhone: with + Phone, teleport from the phone itself with your computer off (iOS 26, renewed every 7 days). Pick USB, Wi-Fi or Tailscale from the new connection menu. Name your saved places and give them icons. Report a problem and get steps to try. Tailscale now works properly on a Mac.",
+  "url": "https://github.com/gmazaratti/UseAlibi-releases/releases/download/v0.2.3/UseAlibi-Setup.exe",
+  "url_macos": "https://github.com/gmazaratti/UseAlibi-releases/releases/download/v0.2.3/UseAlibi-macOS.dmg",
+  "version_windows": "0.2.3",
+  "date_windows": "2026-12-25",
+  "notes_windows": "UseAlibi on your iPhone: with + Phone, teleport from the phone itself with your computer off (iOS 26, renewed every 7 days). Pick USB, Wi-Fi or Tailscale from the new connection menu. Name your saved places and give them icons. Report a problem and get steps to try. Tailscale now works properly on a Mac.",
+  "version_macos": "0.2.3",
+  "date_macos": "2026-12-25",
+  "notes_macos": "UseAlibi on your iPhone: with + Phone, teleport from the phone itself with your computer off (iOS 26, renewed every 7 days). Pick USB, Wi-Fi or Tailscale from the new connection menu. Name your saved places and give them icons. Report a problem and get steps to try. Tailscale now works properly on a Mac.",
   "min_version_windows": "0.2.0",
-  "min_version_macos": "0.2.0"
+  "min_version_macos": "0.2.0",
+  "version_iphone": "0.26",
+  "older": [
+    {
+      "version": "0.2.0",
+      "date": "2026-12-22",
+      "url": "https://github.com/gmazaratti/UseAlibi-releases/releases/download/v0.2.0/UseAlibi-Setup.exe",
+      "url_macos": "https://github.com/gmazaratti/UseAlibi-releases/releases/download/v0.2.0/UseAlibi-macOS.dmg"
+    }
+  ]
 }
