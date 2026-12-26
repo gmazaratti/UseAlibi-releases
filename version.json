@@ -1,19 +1,25 @@
 {
-  "version": "0.2.4",
-  "date": "2026-12-25",
-  "notes": "Your iPhone stays where you put it: with + Phone, on supported iPhones, teleport, close UseAlibi and turn your computer off. Stop counts even when your iPhone can't be reached. New iPhone widgets, and the iPhone app can renew over Wi-Fi. Tighter security.",
-  "url": "https://github.com/gmazaratti/UseAlibi-releases/releases/download/v0.2.4/UseAlibi-Setup.exe",
-  "url_macos": "https://github.com/gmazaratti/UseAlibi-releases/releases/download/v0.2.4/UseAlibi-macOS.dmg",
-  "version_windows": "0.2.4",
-  "date_windows": "2026-12-25",
-  "notes_windows": "Your iPhone stays where you put it: with + Phone, on supported iPhones, teleport, close UseAlibi and turn your computer off. Stop counts even when your iPhone can't be reached. New iPhone widgets, and the iPhone app can renew over Wi-Fi. Tighter security.",
-  "version_macos": "0.2.4",
-  "date_macos": "2026-12-25",
-  "notes_macos": "Your iPhone stays where you put it: with + Phone, on supported iPhones, teleport, close UseAlibi and turn your computer off. Stop counts even when your iPhone can't be reached. New iPhone widgets, and the iPhone app can renew over Wi-Fi. Tighter security.",
+  "version": "0.2.5",
+  "date": "2026-12-26",
+  "notes": "A shorter setup that has you teleporting in minutes, and shows each iPhone message before it appears. Fixed: signing in to Apple to put UseAlibi on your iPhone. Tailscale installs from inside UseAlibi. Open at startup, a new icon, and a list of which iOS versions work.",
+  "url": "https://github.com/gmazaratti/UseAlibi-releases/releases/download/v0.2.5/UseAlibi-Setup.exe",
+  "url_macos": "https://github.com/gmazaratti/UseAlibi-releases/releases/download/v0.2.5/UseAlibi-macOS.dmg",
+  "version_windows": "0.2.5",
+  "date_windows": "2026-12-26",
+  "notes_windows": "A shorter setup that has you teleporting in minutes, and shows each iPhone message before it appears. Fixed: signing in to Apple to put UseAlibi on your iPhone. Tailscale installs from inside UseAlibi. Open at startup, a new icon, and a list of which iOS versions work.",
+  "version_macos": "0.2.5",
+  "date_macos": "2026-12-26",
+  "notes_macos": "A shorter setup that has you teleporting in minutes, and shows each iPhone message before it appears. Fixed: signing in to Apple to put UseAlibi on your iPhone. Tailscale installs from inside UseAlibi. Open at startup, a new icon, and a list of which iOS versions work.",
   "min_version_windows": "0.2.0",
   "min_version_macos": "0.2.0",
-  "version_iphone": "0.31",
+  "version_iphone": "0.44",
   "older": [
+    {
+      "version": "0.2.4",
+      "date": "2026-12-25",
+      "url": "https://github.com/gmazaratti/UseAlibi-releases/releases/download/v0.2.4/UseAlibi-Setup.exe",
+      "url_macos": "https://github.com/gmazaratti/UseAlibi-releases/releases/download/v0.2.4/UseAlibi-macOS.dmg"
+    },
     {
       "version": "0.2.3",
       "date": "2026-12-25",
@@ -33,7 +39,7 @@
       {
         "ios": "27",
         "computer": "works",
-        "iphone": "untested",
+        "iphone": "works",
         "note": ""
       },
       {
