@@ -1,18 +1,18 @@
 {
-  "version": "0.2.8",
+  "version": "0.2.9",
   "date": "2026-12-28",
-  "notes": "Setup is easier: a small moving picture shows every tap for Developer Mode, and Check my setup no longer warns about Wi-Fi while your iPhone is connected.",
-  "url": "https://github.com/gmazaratti/UseAlibi-releases/releases/download/v0.2.8/UseAlibi-Setup.exe",
-  "url_macos": "https://github.com/gmazaratti/UseAlibi-releases/releases/download/v0.2.8/UseAlibi-macOS.dmg",
-  "version_windows": "0.2.8",
+  "notes": "UseAlibi tells you when your sign-in has ended or a payment failed, and what to do next. It also tries a second way when an iPhone doesn't answer a teleport.",
+  "url": "https://github.com/gmazaratti/UseAlibi-releases/releases/download/v0.2.9/UseAlibi-Setup.exe",
+  "url_macos": "https://github.com/gmazaratti/UseAlibi-releases/releases/download/v0.2.9/UseAlibi-macOS.dmg",
+  "version_windows": "0.2.9",
   "date_windows": "2026-12-28",
-  "notes_windows": "Setup is easier: a small moving picture shows every tap for Developer Mode, and Check my setup no longer warns about Wi-Fi while your iPhone is connected.",
-  "version_macos": "0.2.8",
+  "notes_windows": "UseAlibi tells you when your sign-in has ended or a payment failed, and what to do next. It also tries a second way when an iPhone doesn't answer a teleport.",
+  "version_macos": "0.2.9",
   "date_macos": "2026-12-28",
-  "notes_macos": "Setup is easier: a small moving picture shows every tap for Developer Mode. On a Mac, keeping it awake ends when you quit UseAlibi.",
+  "notes_macos": "UseAlibi tells you when your sign-in has ended or a payment failed, and what to do next. It also tries a second way when an iPhone doesn't answer a teleport.",
   "min_version_windows": "0.2.0",
   "min_version_macos": "0.2.0",
-  "version_iphone": "0.59",
+  "version_iphone": "0.60",
   "auto_windows": true,
   "auto_macos": true,
   "ios_support": {
@@ -48,6 +48,12 @@
     "activity"
   ],
   "older": [
+    {
+      "version": "0.2.8",
+      "date": "2026-12-28",
+      "url": "https://github.com/gmazaratti/UseAlibi-releases/releases/download/v0.2.8/UseAlibi-Setup.exe",
+      "url_macos": "https://github.com/gmazaratti/UseAlibi-releases/releases/download/v0.2.8/UseAlibi-macOS.dmg"
+    },
     {
       "version": "0.2.7",
       "date": "2026-12-27",
