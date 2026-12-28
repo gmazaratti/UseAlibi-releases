@@ -1,21 +1,59 @@
 {
-  "version": "0.2.7",
-  "date": "2026-12-27",
-  "notes": "Trips you start on your computer keep going until they arrive, and Stop answers right away after one. A short film shows each way to connect.",
-  "url": "https://github.com/gmazaratti/UseAlibi-releases/releases/download/v0.2.7/UseAlibi-Setup.exe",
-  "url_macos": "https://github.com/gmazaratti/UseAlibi-releases/releases/download/v0.2.7/UseAlibi-macOS.dmg",
-  "version_windows": "0.2.7",
-  "date_windows": "2026-12-27",
-  "notes_windows": "Trips you start on your computer keep going until they arrive, and Stop answers right away after one. A short film shows each way to connect.",
-  "version_macos": "0.2.7",
-  "date_macos": "2026-12-27",
-  "notes_macos": "Trips you start on your computer keep going until they arrive, and Stop answers right away after one. A short film shows each way to connect.",
+  "version": "0.2.8",
+  "date": "2026-12-28",
+  "notes": "Setup is easier: a small moving picture shows every tap for Developer Mode, and Check my setup no longer warns about Wi-Fi while your iPhone is connected.",
+  "url": "https://github.com/gmazaratti/UseAlibi-releases/releases/download/v0.2.8/UseAlibi-Setup.exe",
+  "url_macos": "https://github.com/gmazaratti/UseAlibi-releases/releases/download/v0.2.8/UseAlibi-macOS.dmg",
+  "version_windows": "0.2.8",
+  "date_windows": "2026-12-28",
+  "notes_windows": "Setup is easier: a small moving picture shows every tap for Developer Mode, and Check my setup no longer warns about Wi-Fi while your iPhone is connected.",
+  "version_macos": "0.2.8",
+  "date_macos": "2026-12-28",
+  "notes_macos": "Setup is easier: a small moving picture shows every tap for Developer Mode. On a Mac, keeping it awake ends when you quit UseAlibi.",
   "min_version_windows": "0.2.0",
   "min_version_macos": "0.2.0",
   "version_iphone": "0.59",
   "auto_windows": true,
   "auto_macos": true,
+  "ios_support": {
+    "notice": "",
+    "rows": [
+      {
+        "ios": "27",
+        "computer": "works",
+        "iphone": "works",
+        "note": ""
+      },
+      {
+        "ios": "26",
+        "computer": "works",
+        "iphone": "works",
+        "note": ""
+      },
+      {
+        "ios": "18",
+        "computer": "works",
+        "iphone": "needs",
+        "note": ""
+      },
+      {
+        "ios": "17",
+        "computer": "works",
+        "iphone": "needs",
+        "note": "On a Mac, 17.4 or newer."
+      }
+    ]
+  },
+  "report": [
+    "activity"
+  ],
   "older": [
+    {
+      "version": "0.2.7",
+      "date": "2026-12-27",
+      "url": "https://github.com/gmazaratti/UseAlibi-releases/releases/download/v0.2.7/UseAlibi-Setup.exe",
+      "url_macos": "https://github.com/gmazaratti/UseAlibi-releases/releases/download/v0.2.7/UseAlibi-macOS.dmg"
+    },
     {
       "version": "0.2.6",
       "date": "2026-12-27",
@@ -46,34 +84,5 @@
       "url": "https://github.com/gmazaratti/UseAlibi-releases/releases/download/v0.2.0/UseAlibi-Setup.exe",
       "url_macos": "https://github.com/gmazaratti/UseAlibi-releases/releases/download/v0.2.0/UseAlibi-macOS.dmg"
     }
-  ],
-  "ios_support": {
-    "notice": "",
-    "rows": [
-      {
-        "ios": "27",
-        "computer": "works",
-        "iphone": "works",
-        "note": ""
-      },
-      {
-        "ios": "26",
-        "computer": "works",
-        "iphone": "works",
-        "note": ""
-      },
-      {
-        "ios": "18",
-        "computer": "works",
-        "iphone": "needs",
-        "note": ""
-      },
-      {
-        "ios": "17",
-        "computer": "works",
-        "iphone": "needs",
-        "note": "On a Mac, 17.4 or newer."
-      }
-    ]
-  }
+  ]
 }
